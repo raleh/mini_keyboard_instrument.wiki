@@ -24,7 +24,8 @@ _Also is needed a nine cables for connect arduino with breadboard._
 
 ### The code
 
-`int buttons[6];
+```
+int buttons[6];
 // set up an array with 6 integers
 int notes[] = {262,294,330,349};
 
@@ -51,5 +52,5 @@ else{
 noTone(8);
 }
 }
-`
+```
 
