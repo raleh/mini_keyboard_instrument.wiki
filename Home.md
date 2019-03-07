@@ -53,4 +53,7 @@ noTone(8);
 }
 }
 ```
+**Link to project:**
+[mini keyboard](https://github.com/raleh/mini_keyboard_instrument)
 
+![github logo](https://github.githubassets.com/images/modules/open_graph/github-logo.png)
